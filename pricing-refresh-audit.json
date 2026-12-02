@@ -1,9 +1,21 @@
 {
-  "checked_at": "2026-12-01T04:24:50.582063+00:00",
+  "checked_at": "2026-12-02T12:13:19.920992+00:00",
   "sources": {
     "OpenAI": "https://developers.openai.com/api/docs/pricing",
     "Anthropic": "https://platform.claude.com/docs/en/about-claude/pricing"
   },
-  "changes": [],
+  "changes": [
+    {
+      "model": "GPT-5.6 Sol",
+      "from": [
+        4.0,
+        20.0
+      ],
+      "to": [
+        5.0,
+        30.0
+      ]
+    }
+  ],
   "errors": []
 }
